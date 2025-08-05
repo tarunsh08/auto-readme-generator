@@ -1,0 +1,50 @@
+# {{projectName}}
+
+{{description}}
+
+---
+
+## 🚀 Tech Stack
+
+- React
+{{#if isVite}}- Vite{{/if}}
+{{#if isCRA}}- Create React App{{/if}}
+{{#if isNext}}- Next.js{{/if}}
+
+{{#if router}}
+- Routing: {{router}}
+{{/if}}
+
+{{#if stateManagement.length}}
+- State Management:
+{{#each stateManagement}}  - {{this}}
+{{/each}}
+{{/if}}
+
+{{#if styling.length}}
+- Styling:
+{{#each styling}}  - {{this}}
+{{/each}}
+{{/if}}
+
+---
+
+## 📂 Folder Structure
+
+{{folderTree}}
+
+
+---
+
+## 🛠️ Scripts
+
+{{#each scripts}}
+- `{{@key}}`: `{{this}}`
+{{/each}}
+
+---
+
+## 📦 Installation
+
+```bash
+npm install

@@ -1,0 +1,39 @@
+{
+  "name": "auto-readme-tarun",
+  "version": "1.0.2",
+  "main": "dist/index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "esbuild src/main.js --bundle --platform=node --outdir=dist --format=esm --target=node14",
+    "prepublishOnly": "npm run build",
+    "start": "node dist/main.js"
+  },
+  "bin": {
+    "auto-readme": "./bin/index.js"
+  },
+  "type": "module",
+  "keywords": [
+    "readme",
+    "cli",
+    "generator",
+    "handlebars"
+  ],
+  "author": "Tarun Sharma",
+  "license": "MIT",
+  "description": "A CLI tool to generate README.md automatically from project files.",
+  "dependencies": {
+    "chalk": "^5.4.1",
+    "commander": "^14.0.0",
+    "fs-extra": "^11.3.0",
+    "globby": "^13.2.2",
+    "handlebars": "^4.7.8"
+  },
+  "devDependencies": {
+    "esbuild": "^0.18.0"
+  },
+  "files": [
+    "dist",
+    "bin",
+    "src/template"
+  ]
+}
